@@ -1,5 +1,11 @@
 # Exact uniform average mixing on the eight-site quantum spin chain
 
+**Byline:** Chain.Ren · Independent research
+
+**Version:** [proof-v1.0.0](https://github.com/Asakitan/p8-random-time-mixing/releases/tag/proof-v1.0.0) · version date: 2026-11-26 (Australia/Sydney); see the release for the actual publication timestamp.
+
+OpenAI Codex provided substantive assistance with the proof and reproducibility materials. No institutional endorsement, peer review, or verified worldwide priority is claimed.
+
 **Theorem.** Let $A$ be the adjacency matrix of the path $P_8$, with unit edge coupling and $\hbar=1$, and $M(t)_{ij}=|(e^{itA})_{ij}|^2$. There is a probability law supported on the following **actual readout times**:
 $
  0,\ 1,\ 3/2,\ 5/2,\ 3,\ 4,\ 9/2,\ 6,\ 13/2,\ 15/2,\ 8,\ 19/2,\ 10,\ 11,\ 23/2,\ 15,\ 31/2

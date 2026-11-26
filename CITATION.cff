@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "To cite the independently released proof and verification materials, use the versioned citation below."
+title: "Exact uniform average mixing on the eight-site quantum spin chain"
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: "2026-11-26"
+url: "https://github.com/Asakitan/p8-random-time-mixing/releases/tag/proof-v1.0.0"
+repository-code: "https://github.com/Asakitan/p8-random-time-mixing"
+license: MIT
+preferred-citation:
+  type: report
+  title: "Exact uniform average mixing on the eight-site quantum spin chain"
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: "https://github.com/Asakitan/p8-random-time-mixing/blob/proof-v1.0.0/PROOF.md"
