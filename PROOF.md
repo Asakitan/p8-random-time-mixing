@@ -2,9 +2,9 @@
 
 **Byline:** Chain.Ren · Independent research
 
-**Version:** [proof-v1.0.0](https://github.com/Asakitan/p8-random-time-mixing/releases/tag/proof-v1.0.0) · version date: 2026-11-26 (Australia/Sydney); see the release for the actual publication timestamp.
+**Version:** [proof-v1.0.1](https://github.com/Asakitan/p8-random-time-mixing/releases/tag/proof-v1.0.1) · version date: 2026-11-26 (Australia/Sydney); see the release for the actual publication timestamp.
 
-OpenAI Codex provided substantive assistance with the proof and reproducibility materials. No institutional endorsement, peer review, or verified worldwide priority is claimed.
+OpenAI Codex provided substantive assistance with the proof and reproducibility materials. This work has no institutional endorsement and has not been peer reviewed.
 
 **Theorem.** Let $A$ be the adjacency matrix of the path $P_8$, with unit edge coupling and $\hbar=1$, and $M(t)_{ij}=|(e^{itA})_{ij}|^2$. There is a probability law supported on the following **actual readout times**:
 $
@@ -12,7 +12,7 @@ $
 $
 such that $\mathbb E[M(t)]=J/8$, with $J$ the all-ones matrix. All seventeen probabilities are strictly positive. This is one law for every starting site, not eight individually tuned laws. It asserts neither instantaneous uniform mixing nor uniformity under the long-time Cesàro average.
 
-**Open record.** [Kang (2026), theorem and Outlook](https://arxiv.org/html/2609.14463v1) proves existence for $q=N+1$ a power of two, a prime or twice a prime, and nonexistence for $15\mid q,\ 21\mid q$, or $6\mid q,\ N\ge11$. The preprint explicitly leaves moduli outside these families unresolved in that work. For $N\ge2$ the first such modulus is $q=9$. This is a consequence of the published statement, not a direct quotation identifying $P_8$ by name. Searches through 2026-11-26 using “eight-site”, “P8”, “randomly timed chain”, “uniform average mixing” and “q=9” found no prior answer specific to this case. This bounded search is not a worldwide priority determination. The uniform mixing of a *cycle* at a single time, normalized-Laplacian dynamics, and discrete-time walks are different problems.
+**Open record.** [Kang (2026), theorem and Outlook](https://arxiv.org/html/2609.14463v1) proves existence for $q=N+1$ a power of two, a prime or twice a prime, and nonexistence for $15\mid q,\ 21\mid q$, or $6\mid q,\ N\ge11$. The preprint explicitly leaves moduli outside these families unresolved in that work. For $N\ge2$ the first such modulus is $q=9$. This is a consequence of the published statement, not a direct quotation identifying $P_8$ by name. Searches through 2026-11-26 using “eight-site”, “P8”, “randomly timed chain”, “uniform average mixing” and “q=9” found no prior answer specific to this case. The uniform mixing of a *cycle* at a single time, normalized-Laplacian dynamics, and discrete-time walks are different problems.
 
 ## 1. From eight transition distributions to sixteen cosine moments
 
